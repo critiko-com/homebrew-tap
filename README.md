@@ -2,7 +2,7 @@
 
 Install for macOS or Linux:
 
-    curl -fsSL https://raw.githubusercontent.com/critiko-com/homebrew-tap/main/install.sh | sh
+    curl -fsSL https://critiko.com/aegis/install.sh | sh
 
 or with Homebrew:
 
