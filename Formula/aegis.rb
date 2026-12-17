@@ -1,16 +1,16 @@
 class Aegis < Formula
   desc "Security checks for the apps you own"
   homepage "https://github.com/critiko-com/homebrew-tap"
-  version "0.1.0"
+  version "0.2.0"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/critiko-com/homebrew-tap/releases/download/v0.1.0/aegis-aarch64-apple-darwin"
-      sha256 "55581b75484de90abde926f66496697bcfc8a82874c8817d47fb9ed1179c39b6"
+      url "https://github.com/critiko-com/homebrew-tap/releases/download/v0.2.0/aegis-aarch64-apple-darwin"
+      sha256 "ec2311aba263e4406b0c9bb07434331d2d333973ec88e47b7a4c554306a068cc"
     elsif Hardware::CPU.intel?
-      url "https://github.com/critiko-com/homebrew-tap/releases/download/v0.1.0/aegis-x86_64-apple-darwin"
-      sha256 "306b1ab897508f72d2e89051d9383636d065cd04bb8ae8c089f6d8c76c70d3a4"
+      url "https://github.com/critiko-com/homebrew-tap/releases/download/v0.2.0/aegis-x86_64-apple-darwin"
+      sha256 "eba9eaac8641f68efcaacb364c6f69b2d1d9cbf8f25fa225e20d84a75e238e8a"
     else
       odie "Aegis supports arm64 and x86_64 macOS"
     end
@@ -18,11 +18,11 @@ class Aegis < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/critiko-com/homebrew-tap/releases/download/v0.1.0/aegis-aarch64-unknown-linux-musl"
-      sha256 "4f11d808a2473a405f8f3b2d243cfe5ee4b7b9a7f56acae7b75c4e9650caa2ec"
+      url "https://github.com/critiko-com/homebrew-tap/releases/download/v0.2.0/aegis-aarch64-unknown-linux-musl"
+      sha256 "db5eed691a051a03f5f9e8b0bb51cbfbf3f8a4a5539a3d47e8a9b049d0798899"
     elsif Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/critiko-com/homebrew-tap/releases/download/v0.1.0/aegis-x86_64-unknown-linux-musl"
-      sha256 "858d8744f2c4c6da4ea7dfee414c2c1bb907fa24b52ebdb0daae8f9a7dfa56a3"
+      url "https://github.com/critiko-com/homebrew-tap/releases/download/v0.2.0/aegis-x86_64-unknown-linux-musl"
+      sha256 "0ff8950a0401d9d8318c593afa813a0400aae62d4cc1bc0c415312a9b3aa65df"
     else
       odie "Aegis supports arm64 and x86_64 Linux"
     end

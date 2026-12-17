@@ -3,8 +3,8 @@
 # The version and each binary's digest below are pinned to this release.
 set -eu
 
-version="0.1.0"
-base="https://github.com/critiko-com/homebrew-tap/releases/download/v0.1.0"
+version="0.2.0"
+base="https://github.com/critiko-com/homebrew-tap/releases/download/v0.2.0"
 
 say() {
   printf '%s\n' "$*" >&2
@@ -31,19 +31,19 @@ esac
 case "$os/$arch" in
   darwin/arm64)
     asset="aegis-aarch64-apple-darwin"
-    digest="55581b75484de90abde926f66496697bcfc8a82874c8817d47fb9ed1179c39b6"
+    digest="ec2311aba263e4406b0c9bb07434331d2d333973ec88e47b7a4c554306a068cc"
     ;;
   darwin/x86_64)
     asset="aegis-x86_64-apple-darwin"
-    digest="306b1ab897508f72d2e89051d9383636d065cd04bb8ae8c089f6d8c76c70d3a4"
+    digest="eba9eaac8641f68efcaacb364c6f69b2d1d9cbf8f25fa225e20d84a75e238e8a"
     ;;
   linux/arm64)
     asset="aegis-aarch64-unknown-linux-musl"
-    digest="4f11d808a2473a405f8f3b2d243cfe5ee4b7b9a7f56acae7b75c4e9650caa2ec"
+    digest="db5eed691a051a03f5f9e8b0bb51cbfbf3f8a4a5539a3d47e8a9b049d0798899"
     ;;
   linux/x86_64)
     asset="aegis-x86_64-unknown-linux-musl"
-    digest="858d8744f2c4c6da4ea7dfee414c2c1bb907fa24b52ebdb0daae8f9a7dfa56a3"
+    digest="0ff8950a0401d9d8318c593afa813a0400aae62d4cc1bc0c415312a9b3aa65df"
     ;;
   *) fail "unsupported platform" ;;
 esac
