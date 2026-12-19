@@ -8,7 +8,7 @@ or with Homebrew:
 
     brew install critiko-com/tap/aegis
 
-Version 0.2.0 from 3dcfee8f83c0. Release assets:
+Version 0.3.0 from 81be24128c87. Release assets:
 aegis-aarch64-apple-darwin, aegis-x86_64-apple-darwin,
 aegis-x86_64-unknown-linux-musl and aegis-aarch64-unknown-linux-musl,
 with SHA256SUMS.
